@@ -500,42 +500,7 @@ function Home() {
         </div>
       </section>
 
-      {/* 2027 Grade R Admissions Notice */}
-      <section className="py-14 px-6 bg-[#F5F5F5]">
-        <div className="max-w-5xl mx-auto bg-white border-l-4 border-[#D4A017] shadow-md rounded-lg p-8 md:p-10">
-
-          <p className="text-[#D4A017] font-bold uppercase tracking-wider mb-3">
-            2027 Admissions
-          </p>
-
-          <h2 className="text-2xl md:text-3xl font-bold text-[#1B2A4A] mb-4">
-            Grade R Spaces Still Available for 2027!
-          </h2>
-
-          <p className="text-gray-600 leading-relaxed mb-6">
-            Parents and guardians interested in Grade R admission for 2027
-            are invited to visit the school office for further information.
-          </p>
-
-          <h3 className="font-bold text-[#1B2A4A] mb-3">
-            School Office Hours
-          </h3>
-
-          <div className="space-y-2 text-gray-700">
-            <p>
-              <strong>Monday – Thursday:</strong> 08:00 – 15:00
-            </p>
-            <p>
-              <strong>Friday:</strong> 08:00 – 13:00
-            </p>
-          </div>
-
-          <p className="text-sm text-gray-500 mt-6">
-            Please visit the Masibambane College office for further details.
-          </p>
-
-        </div>
-      </section>
+    
 
       {/* Admissions CTA */}
       <section className="bg-[#D4A017] py-16 px-6">
