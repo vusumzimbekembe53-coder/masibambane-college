@@ -20,6 +20,7 @@ import AdmissionsReports from './pages/staff/AdmissionsReports'
 import SponsorManagement from './pages/staff/SponsorManagement'
 import AnnouncementManagement from './pages/staff/AnnouncementManagement'
 import SchoolDocumentManagement from './pages/staff/SchoolDocumentManagement'
+import GalleryManagement from './pages/staff/GalleryManagement'
 
 import SchoolManagement from './pages/admin/SchoolManagement'
 import LearnerManagement from './pages/admin/LearnerManagement'
@@ -72,6 +73,12 @@ function App() {
         <Route
           path="/admin/school-documents"
           element={<SchoolDocumentManagement />}
+        />
+
+        {/* Gallery Management */}
+        <Route
+          path="/admin/gallery"
+          element={<GalleryManagement />}
         />
 
         {/* School Management */}

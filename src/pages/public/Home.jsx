@@ -75,69 +75,121 @@ function Home() {
     <div className="min-h-screen bg-white text-[#333333]">
 
       {/* Hero Section */}
-      <section className="bg-[#1B2A4A] text-white">
-        <div className="max-w-7xl mx-auto px-6 py-16 md:py-24 grid md:grid-cols-2 gap-12 items-center">
+      <section className="relative min-h-[620px] md:min-h-[700px] flex items-center overflow-hidden bg-[#1B2A4A]">
 
-          <div>
-            <p className="text-[#D4A017] font-semibold uppercase tracking-[3px] mb-4">
-              Welcome to Masibambane College
+        {/* Background Image */}
+        <div
+          className="absolute inset-0 bg-cover bg-center"
+          style={{
+            backgroundImage: `url("${heroImage}")`
+          }}
+        />
+
+        {/* Dark Overlay */}
+        <div className="absolute inset-0 bg-gradient-to-r from-[#101C32]/95 via-[#1B2A4A]/85 to-[#1B2A4A]/50" />
+
+        {/* Decorative Gold Detail */}
+        <div className="absolute top-0 right-0 w-1/3 h-full bg-[#D4A017]/10 -skew-x-12 translate-x-1/2" />
+
+        <div className="relative z-10 max-w-7xl mx-auto w-full px-6 py-24">
+
+          <div className="max-w-4xl">
+
+            {/* Welcome Label */}
+            <div className="flex items-center gap-3 mb-8">
+              <span className="w-12 h-[2px] bg-[#D4A017]" />
+
+              <p className="text-[#D4A017] font-bold uppercase tracking-[4px] text-xs md:text-sm">
+                Welcome to Masibambane College
+              </p>
+            </div>
+
+            {/* School Motto */}
+            <p className="text-white/80 uppercase tracking-[5px] text-sm md:text-base font-semibold mb-5">
+              Our Motto
             </p>
 
-            <h1 className="text-4xl md:text-6xl font-bold leading-tight mb-6">
-              Inspiring Excellence.
-              <span className="text-[#D4A017]"> Building Futures.</span>
+            <h1 className="text-5xl sm:text-6xl md:text-8xl font-extrabold leading-[1.05] tracking-tight mb-8">
+              <span className="block text-white">
+                CARE AND
+              </span>
+
+              <span className="block text-[#D4A017] mt-2">
+                EXCELLENCE
+              </span>
             </h1>
 
-            <p className="text-gray-300 text-lg leading-relaxed mb-8 max-w-xl">
-              Providing quality education from Grade R to Grade 12,
-              empowering learners to reach their full potential.
+            <div className="w-24 h-1.5 bg-[#D4A017] rounded-full mb-8" />
+
+            {/* Description */}
+            <p className="text-gray-200 text-lg md:text-xl leading-relaxed mb-10 max-w-2xl">
+              At Masibambane College, we believe in nurturing every
+              learner through quality education, care and a commitment
+              to excellence. Together, we build brighter futures.
             </p>
 
+            {/* School Information */}
+            <div className="flex flex-wrap items-center gap-x-6 gap-y-3 mb-10 text-white/90 text-sm md:text-base">
+
+              <span className="flex items-center gap-2">
+                <span className="text-[#D4A017]">◆</span>
+                Grade R–12
+              </span>
+
+              <span className="hidden sm:block text-white/40">|</span>
+
+              <span className="flex items-center gap-2">
+                <span className="text-[#D4A017]">◆</span>
+                Orange Farm
+              </span>
+
+              <span className="hidden sm:block text-white/40">|</span>
+
+              <span className="flex items-center gap-2">
+                <span className="text-[#D4A017]">◆</span>
+                Independent School
+              </span>
+
+            </div>
+
+            {/* Buttons */}
             <div className="flex flex-wrap gap-4">
+
               <Link
                 to="/apply"
-                className="bg-[#D4A017] text-[#1B2A4A] px-8 py-3 rounded-md font-semibold hover:bg-white transition duration-300"
+                className="bg-[#D4A017] text-[#1B2A4A] px-9 py-4 rounded-md font-bold hover:bg-white transition duration-300 shadow-lg text-center"
               >
                 Apply Now
+                <span className="ml-3">→</span>
               </Link>
 
               <Link
                 to="/about"
-                className="border border-white px-8 py-3 rounded-md font-semibold hover:bg-white hover:text-[#1B2A4A] transition duration-300"
+                className="border-2 border-white/80 text-white px-9 py-4 rounded-md font-bold hover:bg-white hover:text-[#1B2A4A] transition duration-300 text-center"
               >
                 Discover Our School
               </Link>
+
             </div>
+
           </div>
 
-          <div className="relative h-[350px] md:h-[580px] rounded-2xl overflow-hidden shadow-2xl">
-            <img
-              src={heroImage}
-              alt="Masibambane College"
-              className="w-full h-full object-cover"
-            />
+          {/* Bottom Motto Strip */}
+          <div className="mt-16 pt-6 border-t border-white/20 flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3">
 
-            <div className="absolute inset-0 bg-gradient-to-t from-[#1B2A4A]/70 via-transparent to-transparent" />
+            <p className="text-white/70 text-xs md:text-sm uppercase tracking-[3px]">
+              Masibambane College
+            </p>
 
-            <div className="absolute bottom-6 left-6 right-6 text-white">
-              <p className="text-sm uppercase tracking-widest text-[#D4A017] font-semibold">
-                Masibambane College
-              </p>
+            <p className="text-[#D4A017] text-sm font-bold uppercase tracking-[3px]">
+              CARE AND EXCELLENCE
+            </p>
 
-              <h2 className="text-2xl md:text-3xl font-bold mt-2">
-                Building Brighter Futures
-              </h2>
-
-              <p className="text-gray-200 mt-2">
-                Orange Farm · Grade R–12
-              </p>
-            </div>
           </div>
 
         </div>
       </section>
 
-    
       {/* School Highlights */}
       <section className="py-20 bg-[#F5F5F5]">
         <div className="max-w-7xl mx-auto px-6">
@@ -427,137 +479,126 @@ function Home() {
         </div>
       </section>
 
-  {/* Announcements Section */}
-     
-{!loadingAnnouncements && announcements.length > 0 && (
-  <section className="relative py-20 bg-gradient-to-b from-[#F8FAFC] to-[#EEF2F7]">
-    <div className="max-w-7xl mx-auto px-6">
+      {/* Announcements Section */}
+      {!loadingAnnouncements && announcements.length > 0 && (
+        <section className="relative py-20 bg-gradient-to-b from-[#F8FAFC] to-[#EEF2F7]">
+          <div className="max-w-7xl mx-auto px-6">
 
-      {/* Section Heading */}
-      <div className="text-center max-w-3xl mx-auto mb-12">
-        <span className="inline-block text-[#B88913] bg-[#D4A017]/10 px-5 py-2 rounded-full text-xs font-bold uppercase tracking-[0.2em] mb-4">
-          Stay Updated
-        </span>
+            <div className="text-center max-w-3xl mx-auto mb-12">
+              <span className="inline-block text-[#B88913] bg-[#D4A017]/10 px-5 py-2 rounded-full text-xs font-bold uppercase tracking-[0.2em] mb-4">
+                Stay Updated
+              </span>
 
-        <h2 className="text-3xl md:text-5xl font-extrabold text-[#1B2A4A]">
-          School Announcements
-        </h2>
+              <h2 className="text-3xl md:text-5xl font-extrabold text-[#1B2A4A]">
+                School Announcements
+              </h2>
 
-        <div className="w-20 h-1 bg-[#D4A017] mx-auto mt-5 rounded-full" />
+              <div className="w-20 h-1 bg-[#D4A017] mx-auto mt-5 rounded-full" />
 
-        <p className="text-gray-600 mt-5 leading-relaxed text-base md:text-lg">
-          Keep up with the latest news, important notices and activities
-          at Masibambane College.
-        </p>
-      </div>
-
-      {/* Announcement Cards */}
-      <div className="grid md:grid-cols-2 gap-7">
-        {announcements.map((announcement) => (
-          <article
-            key={announcement._id}
-            className={`group relative bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 ${
-              announcement.category === 'Urgent'
-                ? 'ring-1 ring-red-200'
-                : ''
-            }`}
-          >
-            {/* Top Accent */}
-            <div
-              className={`h-1.5 w-full ${
-                announcement.category === 'Urgent'
-                  ? 'bg-red-600'
-                  : 'bg-[#D4A017]'
-              }`}
-            />
-
-            <div className="p-6 md:p-8">
-
-              {/* Category and Date */}
-              <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
-                <span
-                  className={`px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border ${getCategoryStyle(
-                    announcement.category
-                  )}`}
-                >
-                  {announcement.category || 'General'}
-                </span>
-
-                <span className="flex items-center gap-2 text-sm text-gray-500">
-                  <svg
-                    className="w-4 h-4 text-[#D4A017]"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
-                    />
-                  </svg>
-                  {formatDate(announcement.publishDate)}
-                </span>
-              </div>
-
-              {/* Urgent Notice */}
-              {announcement.category === 'Urgent' && (
-                <div className="flex items-center gap-2 text-red-600 text-xs font-bold uppercase tracking-widest mb-3">
-                  <span className="w-2 h-2 bg-red-600 rounded-full animate-pulse" />
-                  Important Notice
-                </div>
-              )}
-
-              {/* Title */}
-              <h3 className="text-xl md:text-2xl font-bold text-[#1B2A4A] mb-4 leading-snug group-hover:text-[#B88913] transition-colors">
-                {announcement.title}
-              </h3>
-
-              {/* Content */}
-              <p className="text-gray-600 leading-7 whitespace-pre-line break-words text-[15px]">
-                {announcement.content}
+              <p className="text-gray-600 mt-5 leading-relaxed text-base md:text-lg">
+                Keep up with the latest news, important notices and activities
+                at Masibambane College.
               </p>
-
-              <div className="mt-7 pt-5 border-t border-gray-100 flex items-center justify-between">
-                <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">
-                  Masibambane College
-                </span>
-
-                <span className="w-8 h-8 rounded-full bg-[#D4A017]/10 flex items-center justify-center text-[#B88913] group-hover:bg-[#D4A017] group-hover:text-white transition-all">
-                  <svg
-                    className="w-4 h-4"
-                    fill="none"
-                    stroke="currentColor"
-                    viewBox="0 0 24 24"
-                  >
-                    <path
-                      strokeLinecap="round"
-                      strokeLinejoin="round"
-                      strokeWidth="2"
-                      d="M9 5l7 7-7 7"
-                    />
-                  </svg>
-                </span>
-              </div>
-
             </div>
-          </article>
-        ))}
-      </div>
 
-      {/* Footer */}
-      <div className="text-center mt-12">
-        <p className="text-gray-500 text-sm">
-          For further information, please contact the school office.
-        </p>
-      </div>
+            <div className="grid md:grid-cols-2 gap-7">
+              {announcements.map((announcement) => (
+                <article
+                  key={announcement._id}
+                  className={`group relative bg-white rounded-2xl overflow-hidden shadow-md hover:shadow-xl transition-all duration-300 hover:-translate-y-1 border border-gray-100 ${
+                    announcement.category === 'Urgent'
+                      ? 'ring-1 ring-red-200'
+                      : ''
+                  }`}
+                >
+                  <div
+                    className={`h-1.5 w-full ${
+                      announcement.category === 'Urgent'
+                        ? 'bg-red-600'
+                        : 'bg-[#D4A017]'
+                    }`}
+                  />
 
-    </div>
-  </section>
-)}
+                  <div className="p-6 md:p-8">
 
-    
+                    <div className="flex flex-wrap items-center justify-between gap-3 mb-6">
+                      <span
+                        className={`px-4 py-1.5 rounded-full text-xs font-bold uppercase tracking-wider border ${getCategoryStyle(
+                          announcement.category
+                        )}`}
+                      >
+                        {announcement.category || 'General'}
+                      </span>
+
+                      <span className="flex items-center gap-2 text-sm text-gray-500">
+                        <svg
+                          className="w-4 h-4 text-[#D4A017]"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2"
+                            d="M8 7V3m8 4V3m-9 8h10M5 21h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v12a2 2 0 002 2z"
+                          />
+                        </svg>
+                        {formatDate(announcement.publishDate)}
+                      </span>
+                    </div>
+
+                    {announcement.category === 'Urgent' && (
+                      <div className="flex items-center gap-2 text-red-600 text-xs font-bold uppercase tracking-widest mb-3">
+                        <span className="w-2 h-2 bg-red-600 rounded-full animate-pulse" />
+                        Important Notice
+                      </div>
+                    )}
+
+                    <h3 className="text-xl md:text-2xl font-bold text-[#1B2A4A] mb-4 leading-snug group-hover:text-[#B88913] transition-colors">
+                      {announcement.title}
+                    </h3>
+
+                    <p className="text-gray-600 leading-7 whitespace-pre-line break-words text-[15px]">
+                      {announcement.content}
+                    </p>
+
+                    <div className="mt-7 pt-5 border-t border-gray-100 flex items-center justify-between">
+                      <span className="text-xs font-semibold text-gray-400 uppercase tracking-wider">
+                        Masibambane College
+                      </span>
+
+                      <span className="w-8 h-8 rounded-full bg-[#D4A017]/10 flex items-center justify-center text-[#B88913] group-hover:bg-[#D4A017] group-hover:text-white transition-all">
+                        <svg
+                          className="w-4 h-4"
+                          fill="none"
+                          stroke="currentColor"
+                          viewBox="0 0 24 24"
+                        >
+                          <path
+                            strokeLinecap="round"
+                            strokeLinejoin="round"
+                            strokeWidth="2"
+                            d="M9 5l7 7-7 7"
+                          />
+                        </svg>
+                      </span>
+                    </div>
+
+                  </div>
+                </article>
+              ))}
+            </div>
+
+            <div className="text-center mt-12">
+              <p className="text-gray-500 text-sm">
+                For further information, please contact the school office.
+              </p>
+            </div>
+
+          </div>
+        </section>
+      )}
 
       {/* Admissions CTA */}
       <section className="bg-[#D4A017] py-16 px-6">

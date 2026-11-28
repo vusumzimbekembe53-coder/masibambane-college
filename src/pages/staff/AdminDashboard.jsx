@@ -91,6 +91,13 @@ function AdminDashboard() {
       status: 'Available'
     },
     {
+      title: 'Gallery Management',
+      description: 'Upload school photographs, add captions and remove unwanted images from the public Gallery.',
+      icon: '🖼️',
+      path: '/admin/gallery',
+      status: 'New'
+    },
+    {
       title: 'Reports',
       description: 'View admissions statistics and other school reports.',
       icon: '📊',
