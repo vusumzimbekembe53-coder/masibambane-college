@@ -4,8 +4,12 @@ const cors = require('cors')
 const dotenv = require('dotenv')
 const cookieParser = require('cookie-parser')
 
+// Load environment variables before importing routes and configuration
+dotenv.config()
+
 const connectDB = require('./config/db')
 
+// Route imports
 const admissionRoutes = require('./routes/admissionRoutes')
 const trackingRoutes = require('./routes/trackingRoutes')
 const staffRoutes = require('./routes/staffRoutes')
@@ -17,8 +21,7 @@ const learnerRoutes = require('./routes/learnerRoutes')
 const teacherAssignmentRoutes = require('./routes/teacherAssignmentRoutes')
 const assessmentRoutes = require('./routes/assessmentRoutes')
 const learnerMarkRoutes = require('./routes/learnerMarkRoutes')
-
-dotenv.config()
+const galleryRoutes = require('./routes/galleryRoutes')
 
 const app = express()
 
@@ -61,6 +64,7 @@ app.use('/api/learners', learnerRoutes)
 app.use('/api/teacher-assignments', teacherAssignmentRoutes)
 app.use('/api/assessments', assessmentRoutes)
 app.use('/api/learner-marks', learnerMarkRoutes)
+app.use('/api/gallery', galleryRoutes)
 
 // API health check
 app.get('/', (req, res) => {
