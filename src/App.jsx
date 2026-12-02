@@ -6,6 +6,8 @@ import About from './pages/public/About'
 import Gallery from './pages/public/Gallery'
 import Contact from './pages/public/Contact'
 import PartnerWithUs from './pages/public/PartnerWithUs'
+import SchoolCalendar from './pages/public/SchoolCalendar'
+import SchoolFees from './pages/public/SchoolFees'
 
 import Apply from './pages/admissions/Apply'
 import TrackApplication from './pages/admissions/TrackApplication'
@@ -42,6 +44,12 @@ function App() {
           <Route path="/gallery" element={<Gallery />} />
           <Route path="/contact" element={<Contact />} />
           <Route path="/partner-with-us" element={<PartnerWithUs />} />
+
+          {/* School Information */}
+          <Route path="/school-calendar" element={<SchoolCalendar />} />
+          <Route path="/school-fees" element={<SchoolFees />} />
+
+          {/* Admissions */}
           <Route path="/apply" element={<Apply />} />
           <Route path="/track-application" element={<TrackApplication />} />
         </Route>

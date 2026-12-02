@@ -56,11 +56,11 @@ function Navbar() {
     { name: 'Home', path: '/' },
     { name: 'About', path: '/about' },
     { name: 'Gallery', path: '/gallery' },
+    { name: 'School Calendar', path: '/school-calendar' },
+    { name: 'School Fees', path: '/school-fees' },
     { name: 'Contact', path: '/contact' }
   ]
 
-  // Public visitors can see Partner With Us and Staff Login.
-  // Logged-in staff can see their dashboard instead.
   if (!checkingSession) {
     if (staff) {
       links.push({
@@ -68,20 +68,15 @@ function Navbar() {
         path: dashboardLink
       })
     } else {
-      links.push({
-        name: 'Partner With Us',
-        path: '/partner-with-us'
-      })
-
-      links.push({
-        name: 'Staff Login',
-        path: '/staff/login'
-      })
+      links.push(
+        { name: 'Partner With Us', path: '/partner-with-us' },
+        { name: 'Staff Login', path: '/staff/login' }
+      )
     }
   }
 
   const linkClass = ({ isActive }) =>
-    `block font-medium transition-colors duration-200 ${
+    `block font-medium whitespace-nowrap transition-colors duration-200 ${
       isActive
         ? 'text-[#D4A017]'
         : 'text-[#1B2A4A] hover:text-[#D4A017]'
@@ -97,7 +92,7 @@ function Navbar() {
         <NavLink
           to="/"
           onClick={closeMenu}
-          className="flex items-center"
+          className="flex items-center shrink-0"
         >
           <img
             src={logo}
@@ -107,7 +102,7 @@ function Navbar() {
         </NavLink>
 
         {/* Desktop Navigation */}
-        <div className="hidden md:flex items-center gap-5 lg:gap-7">
+        <div className="hidden md:flex items-center gap-4 lg:gap-5">
           {links.map((item) => (
             <NavLink
               key={item.name}
@@ -124,7 +119,7 @@ function Navbar() {
         {!staff && !checkingSession && (
           <NavLink
             to="/apply"
-            className="hidden md:inline-block bg-[#1B2A4A] text-white px-5 lg:px-6 py-3 rounded-md font-semibold hover:bg-[#D4A017] hover:text-[#1B2A4A] transition duration-300"
+            className="hidden md:inline-block shrink-0 bg-[#1B2A4A] text-white px-5 py-3 rounded-md font-semibold hover:bg-[#D4A017] hover:text-[#1B2A4A] transition duration-300"
           >
             Apply Now
           </NavLink>
